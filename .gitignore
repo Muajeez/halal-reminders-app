@@ -1,0 +1,19 @@
+# Flutter / Dart build & tooling
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android signing secrets (NEVER commit)
+android/key.properties
+android/*.jks
+android/*.keystore
+android/.gradle/
+android/local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

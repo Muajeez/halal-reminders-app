@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "146070312655",
+    "project_id": "halal-reminders",
+    "storage_bucket": "halal-reminders.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146070312655:android:13e91ac0425e3dc092c9ba",
+        "android_client_info": {
+          "package_name": "com.example.halal_reminders"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "146070312655-jpkraf4f7112iosnffhhu3opplkeau9j.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.halal_reminders",
+            "certificate_hash": "51dc8aa7588a8b62ef8e46d3643e8d890446ba2c"
+          }
+        },
+        {
+          "client_id": "146070312655-n7tmjbtdrr41kerrsltk9bj8jfm8lqof.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4oGv2wfolkQq4hmkspiOwUfdPRMmBEo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "146070312655-n7tmjbtdrr41kerrsltk9bj8jfm8lqof.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:146070312655:android:38029016e901f27892c9ba",
+        "android_client_info": {
+          "package_name": "com.halalreminders.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "146070312655-e61qf3u5vo3fko4p5vcbirftojaijoq7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.halalreminders.app",
+            "certificate_hash": "51dc8aa7588a8b62ef8e46d3643e8d890446ba2c"
+          }
+        },
+        {
+          "client_id": "146070312655-nec6ir0ui8luh9m8sgue2qpqd5gv45lt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.halalreminders.app",
+            "certificate_hash": "0f948a6cfc35b0abeec89a0cda217b8bf1cebb82"
+          }
+        },
+        {
+          "client_id": "146070312655-n7tmjbtdrr41kerrsltk9bj8jfm8lqof.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4oGv2wfolkQq4hmkspiOwUfdPRMmBEo0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "146070312655-n7tmjbtdrr41kerrsltk9bj8jfm8lqof.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
